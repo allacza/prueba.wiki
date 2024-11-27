@@ -32,4 +32,8 @@ Errores revisar en el archivo: rsl.error.0000
    2499      2010.360          406.609          1019.110          0.004             1.400
 #----------------------------------------------------------------------------------------------
 
+4. Postproceso:
+Extraemos la precipitación con: cdo copy -apply,-expr,'pr=RAINC+RAINNC' [ wrfout_d01_2031-03-0* ] pr.nc
+
+5. Análisis:
 
