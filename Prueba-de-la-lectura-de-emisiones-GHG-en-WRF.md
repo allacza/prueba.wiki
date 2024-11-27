@@ -20,8 +20,8 @@ Luego de modificar los dominios y periodo a modelizar en el archivo "**namelist.
 Errores revisar en el archivo: rsl.error.0000
 
 #----------------------------------------------------------------------------------------------
-## year[1] | co2 (ppmv) [2] | n2o (ppbv)[3] | ch4 (ppbv)[4] | cfc11 (ppbv)[5] | cfc12 (pppbv)[6]
-## Non values are given by  -9999.999 values SSP585
+ year[1] | co2 (ppmv) [2] | n2o (ppbv)[3] | ch4 (ppbv)[4] | cfc11 (ppbv)[5] | cfc12 (pppbv)[6]
+ Non values are given by  -9999.999 values SSP585
    1765      277.913           274.372          738.986          0.000              0.000
    1766      277.958           274.392          739.831          0.000              0.000
    ...
