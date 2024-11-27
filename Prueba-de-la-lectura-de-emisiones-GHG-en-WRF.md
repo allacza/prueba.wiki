@@ -31,6 +31,9 @@ Errores revisar en el archivo: rsl.error.0000
    2498      2011.010          406.617          1019.280          0.004             1.418
    2499      2010.360          406.609          1019.110          0.004             1.400
 #----------------------------------------------------------------------------------------------
+Y activa la opción (disponibles desde la versión WRF 4.4)
+![image](https://github.com/user-attachments/assets/ca04f18d-52a3-41dc-805e-7ecfc4fd578a)
+
 
 4. Postproceso:
 Extraemos la precipitación con: cdo copy -apply,-expr,'pr=RAINC+RAINNC' [ wrfout_d01_2031-03-0* ] pr.nc
