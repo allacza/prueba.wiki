@@ -5,8 +5,8 @@ A continuación se presentan los pasos para la inclusión en emisiones GHG en mo
 ![Area_sudamerica](https://github.com/user-attachments/assets/4ace1a4b-016b-4eb6-a9e8-262476c53213)
 
 2. Preprocesamiento:
-Se leen datos de las condiciones atmosféricas y la temperatura de agua de mar del modelo.
 
+Se leen datos de las condiciones atmosféricas y la temperatura de agua de mar del modelo.
 Luego de modificar los dominios y periodo a modelizar en el archivo "**namelist.wps**"
 Se ejecuta **./geogrid.exe** , para generar las condiciones de borde geográficas.
 ./link_grib.csh atm_203103_NorESM2-MM.grb .
