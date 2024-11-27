@@ -1,7 +1,7 @@
 A continuación se presentan los pasos para la inclusión en emisiones GHG en modelizaciones de largo plazo con el modelo WRF.
 
 1. Determinación del dominio de modelización:
-Se ha generado el área de modelización sobre Sudamérica a 25x25 km, mediante QGIS.
+Se ha generado el área de modelización sobre Sudamérica a 50x50 km, mediante QGIS.
 
 ![Area_sudamerica](https://github.com/user-attachments/assets/4ace1a4b-016b-4eb6-a9e8-262476c53213)
 
