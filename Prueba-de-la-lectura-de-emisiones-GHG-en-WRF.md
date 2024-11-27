@@ -19,6 +19,7 @@ Luego de modificar los dominios y periodo a modelizar en el archivo "**namelist.
 * Generar las condiciones iniciales mediante el **./real.exe**
 Errores revisar en el archivo: rsl.error.0000
 
+* Generar el enlace de: CAMtr_volume_mixing_ratio.SSP585  a  CAMtr_volume_mixing_ratio (En la ultima versión de WRF el valor por defecto es SSP245)
 #----------------------------------------------------------------------------------------------
  year[1] | co2 (ppmv) [2] | n2o (ppbv)[3] | ch4 (ppbv)[4] | cfc11 (ppbv)[5] | cfc12 (pppbv)[6]
  Non values are given by  -9999.999 values SSP585
