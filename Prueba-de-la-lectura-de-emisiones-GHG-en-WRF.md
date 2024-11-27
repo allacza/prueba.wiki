@@ -6,7 +6,7 @@ A continuación se presentan los pasos para la inclusión en emisiones GHG en mo
 
 2. Preprocesamiento:
 
-* Se leen datos de las condiciones atmosféricas y la temperatura de agua de mar del modelo.
+* Se leen datos de las condiciones atmosféricas y la temperatura de agua de mar del modelo NorESM2-MM, que esta a una resolución espacial de 1.25° en longitud y 0.9424084° en latitud, para marzo del 2031.
 * Luego de modificar los dominios y periodo a modelizar en el archivo "**namelist.wps**"
 * Se ejecuta **./geogrid.exe** , para generar las condiciones de borde geográficas.
 * Se genera el enlace a los datos atmosféricos: ./link_grib.csh atm_203103_NorESM2-MM.grb .
