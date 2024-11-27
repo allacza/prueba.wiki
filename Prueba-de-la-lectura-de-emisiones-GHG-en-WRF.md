@@ -7,10 +7,28 @@ Se ha generado el área de modelización sobre Sudamérica a 50x50 km, mediante 
 
 2. Preprocesamiento:
 
-* Se leen datos de las condiciones atmosféricas y la temperatura de agua de mar del modelo NorESM2-MM, que esta a una resolución espacial de 1.25° en longitud y 0.9424084° en latitud, para marzo del 2031.
-* Luego de modificar los dominios y periodo a modelizar en el archivo "**namelist.wps**"
+* Se leen datos de las condiciones atmosféricas y la temperatura de agua de mar del modelo **NorESM2-MM**, que esta a una resolución espacial de 1.25° en longitud y 0.9424084° en latitud, para marzo del 2031.
+
+Luego de modificar los dominios y periodo a modelizar en el archivo "**namelist.wps**"
 * Se ejecuta **./geogrid.exe** , para generar las condiciones de borde geográficas.
 * Se genera el enlace a los datos atmosféricos: ./link_grib.csh atm_203103_NorESM2-MM.grb .
 * Unir mediante ./metgrid.exe
 
 3. Modelización:
+* Preparar los archivos del WRF para la modelización.
+* Generar las condiciones iniciales mediante el **./real.exe**
+Errores revisar en el archivo: rsl.error.0000
+
+#----------------------------------------------------------------------------------------------
+## year[1] | co2 (ppmv) [2] | n2o (ppbv)[3] | ch4 (ppbv)[4] | cfc11 (ppbv)[5] | cfc12 (pppbv)[6]
+## Non values are given by  -9999.999 values SSP585
+   1765      277.913           274.372          738.986          0.000              0.000
+   1766      277.958           274.392          739.831          0.000              0.000
+   ...
+   2031      455.779           341.521          2032.641        187.653            444.039
+
+   2498      2011.010          406.617          1019.280          0.004             1.418
+   2499      2010.360          406.609          1019.110          0.004             1.400
+#----------------------------------------------------------------------------------------------
+
+
